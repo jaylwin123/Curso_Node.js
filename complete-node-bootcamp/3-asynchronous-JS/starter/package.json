@@ -1,0 +1,24 @@
+{
+  "name": "curso_node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaylwin123/Curso_Node.js.git"
+  },
+  "dependencies": {
+    "prettier": "^3.7.4",
+    "superagent": "^10.3.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jaylwin123/Curso_Node.js/issues"
+  },
+  "homepage": "https://github.com/jaylwin123/Curso_Node.js#readme"
+}
